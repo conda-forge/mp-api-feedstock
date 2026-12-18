@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mp-api
-  version: 0.47.2
+  version: "0.47.3"
   python_min: '3.12'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 356e9e9d55c61a0f938f5c1a2c7e6ea0c061a53a480d2f5e00c276f364c48484
+  sha256: c39ea9f22da967c323f2566db2637a8063bc07625a2f931f432bff2c598ddc56
 
 build:
   number: 0
