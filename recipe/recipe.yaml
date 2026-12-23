@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mp-api
-  version: "0.47.3"
+  version: "0.47.4"
   python_min: '3.12'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: c39ea9f22da967c323f2566db2637a8063bc07625a2f931f432bff2c598ddc56
+  sha256: 1869d228e4fe538ae611406ec7c76387a6f2832e0421a0a65821947753165890
 
 build:
   number: 0
@@ -24,13 +24,12 @@ requirements:
     - hatchling
     - pip
   run:
-    - orjson >=3.10,<4
     - boto3 >=1.34
     - python >=${{ python_min }}
     - pymatgen >=2026.10.24
     - requests >=2.23.0
     - monty >=2024.12.10
-    - emmet-core >=0.88.0
+    - emmet-core >=0.88.5rc,<0.88.6
     - deltalake >=1.4.0,<1.6.0
     - pyarrow >=20.0.0
     - rich >=13.0
